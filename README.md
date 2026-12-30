@@ -2,8 +2,6 @@
 
 Hearty Dove Cuisine is a website designed to reduce no-shows by providing a reservation system that allows customers easily make and manage reservations at Hearty Dove Cuisine. It is useful for friends and families who like to dine and socialise out knowing that their reservation is confirmed.
 
-![Live site can be found here](https://hearty-dove.herokuapp.com/)
-
 ## UX
 
 ## Strategy
